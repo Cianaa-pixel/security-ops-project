@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
 
+const LABELS = {
+  cvss: "Severity score (CVSS)",
+  epss: "Chance of exploitation (EPSS)",
+  known_exploited: "Known to be exploited (CISA)",
+};
+
 export default function App() {
   const [findings, setFindings] = useState([]);
   const [error, setError] = useState("");
@@ -18,10 +24,10 @@ export default function App() {
       <table>
         <thead>
           <tr>
-            <th>Severity</th>
+            <th>Risk</th>
+            <th>Why?</th>
             <th>CVE</th>
-            <th>CVSS</th>
-            <th>EPSS</th>
+            <th>Severity</th>
             <th>Package</th>
             <th>Fix version</th>
             <th>Asset</th>
@@ -30,10 +36,18 @@ export default function App() {
         <tbody>
           {findings.map((f) => (
             <tr key={f.id}>
-              <td>{f.severity}</td>
+              <td><strong>{f.risk}</strong></td>
+              <td>
+                <details>
+                  <summary>Explain</summary>
+                  {["cvss", "epss", "known_exploited"].map((k) => (
+                    <div key={k}>{LABELS[k]}: +{f.why[k]}</div>
+                  ))}
+                  <div>Asset multiplier: x{f.why.asset_multiplier}</div>
+                </details>
+              </td>
               <td>{f.cve}</td>
-              <td>{f.cvss ?? "-"}</td>
-              <td>{f.epss != null ? (f.epss * 100).toFixed(1) + "%" : "-"}</td>
+              <td>{f.severity}</td>
               <td>{f.package}</td>
               <td>{f.fixed}</td>
               <td>{f.asset}</td>
