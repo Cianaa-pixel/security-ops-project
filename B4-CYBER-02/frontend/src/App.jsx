@@ -20,6 +20,8 @@ export default function App() {
           <tr>
             <th>Severity</th>
             <th>CVE</th>
+            <th>CVSS</th>
+            <th>EPSS</th>
             <th>Package</th>
             <th>Fix version</th>
             <th>Asset</th>
@@ -30,6 +32,8 @@ export default function App() {
             <tr key={f.id}>
               <td>{f.severity}</td>
               <td>{f.cve}</td>
+              <td>{f.cvss ?? "-"}</td>
+              <td>{f.epss != null ? (f.epss * 100).toFixed(1) + "%" : "-"}</td>
               <td>{f.package}</td>
               <td>{f.fixed}</td>
               <td>{f.asset}</td>

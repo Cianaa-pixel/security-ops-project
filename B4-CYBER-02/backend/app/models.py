@@ -20,6 +20,8 @@ class Finding(Base):
     fixed: Mapped[str | None]
     severity: Mapped[str]
     scanner: Mapped[str]
+    cvss: Mapped[float | None]
+    epss: Mapped[float | None]
     seen_count: Mapped[int] = mapped_column(default=1)
     first_seen: Mapped[datetime] = mapped_column(DateTime, default=now)
     last_seen: Mapped[datetime] = mapped_column(DateTime, default=now)
