@@ -1,0 +1,16 @@
+{
+  "resultsPerPage": 3,
+  "format": "NVD_CVE",
+  "note": "Small hand-made excerpt in the NVD CVE API 2.0 layout, for testing the importer. Replace with real NVD data (see scripts/import_nvd.py).",
+  "vulnerabilities": [
+    {"cve": {"id": "CVE-2021-44228",
+             "descriptions": [{"lang": "en", "value": "Apache Log4j2 JNDI features do not protect against attacker controlled LDAP and other JNDI related endpoints (Log4Shell)."}],
+             "metrics": {"cvssMetricV31": [{"cvssData": {"version": "3.1", "baseScore": 10.0, "baseSeverity": "CRITICAL"}}]}}},
+    {"cve": {"id": "CVE-2020-1472",
+             "descriptions": [{"lang": "en", "value": "Netlogon elevation of privilege vulnerability (Zerologon)."}],
+             "metrics": {"cvssMetricV31": [{"cvssData": {"version": "3.1", "baseScore": 10.0, "baseSeverity": "CRITICAL"}}]}}},
+    {"cve": {"id": "CVE-2017-0144",
+             "descriptions": [{"lang": "en", "value": "Windows SMBv1 remote code execution vulnerability (EternalBlue)."}],
+             "metrics": {"cvssMetricV31": [{"cvssData": {"version": "3.1", "baseScore": 8.1, "baseSeverity": "HIGH"}}]}}}
+  ]
+}
