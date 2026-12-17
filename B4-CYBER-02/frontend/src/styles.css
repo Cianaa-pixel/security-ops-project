@@ -1,0 +1,30 @@
+:root {
+  --bg: #0f1419; --panel: #182029; --line: #263240; --text: #e6edf3; --muted: #8b9bab;
+  --critical: #ef4444; --high: #f97316; --medium: #eab308; --low: #3b82f6; --accent: #22d3ee;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font-size: 20px; } h1 span { color: var(--accent); }
+h2 { margin: 0 0 10px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+main { padding: 20px 24px; display: grid; gap: 16px; grid-template-columns: repeat(12, 1fr); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+.span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-6 { grid-column: span 6; } .span-8 { grid-column: span 8; } .span-12 { grid-column: span 12; }
+@media (max-width: 900px) { main > * { grid-column: span 12 !important; } }
+.big { font-size: 32px; font-weight: 700; }
+.muted { color: var(--muted); }
+button { background: var(--accent); color: #05222a; border: 0; border-radius: 6px; padding: 6px 12px; font-weight: 600; cursor: pointer; margin-left: 6px; }
+button.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+select, input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; color: #fff; }
+.badge.critical { background: var(--critical); } .badge.high { background: var(--high); }
+.badge.medium { background: var(--medium); color: #222; } .badge.low { background: var(--low); }
+.tag { display: inline-block; background: var(--line); border-radius: 4px; padding: 1px 6px; margin: 1px 3px 1px 0; font-size: 12px; }
+.bar { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--accent); }
+pre { background: var(--bg); padding: 10px; border-radius: 6px; max-height: 180px; overflow: auto; margin: 0; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.grow { flex: 1; }
