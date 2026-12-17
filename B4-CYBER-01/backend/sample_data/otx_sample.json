@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "name": "APT28 credential phishing infrastructure",
+      "adversary": "APT28",
+      "attack_ids": [{"id": "T1566", "name": "Phishing"}, {"id": "T1071", "name": "Application Layer Protocol"}],
+      "indicators": [
+        {"type": "IPv4", "indicator": "185.220.101.5"},
+        {"type": "IPv4", "indicator": "91.219.236.18"},
+        {"type": "domain", "indicator": "login-secure-update.com"},
+        {"type": "FileHash-SHA256", "indicator": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"},
+        {"type": "CVE", "indicator": "CVE-2023-23397"}
+      ]
+    },
+    {
+      "name": "Lazarus Group C2 servers",
+      "adversary": "Lazarus Group",
+      "attack_ids": [{"id": "T1105", "name": "Ingress Tool Transfer"}, {"id": "T1059", "name": "Command and Scripting Interpreter"}],
+      "indicators": [
+        {"type": "IPv4", "indicator": "175.45.176.71"},
+        {"type": "IPv4", "indicator": "185.220.101.5"},
+        {"type": "domain", "indicator": "update-cdn-service.net"},
+        {"type": "CVE", "indicator": "CVE-2021-44228"}
+      ]
+    },
+    {
+      "name": "FIN7 payment-card malware delivery",
+      "adversary": "FIN7",
+      "attack_ids": [{"id": "T1204", "name": "User Execution"}, {"id": "T1055", "name": "Process Injection"}],
+      "indicators": [
+        {"type": "IPv4", "indicator": "45.9.148.108"},
+        {"type": "domain", "indicator": "cdn-invoice-portal.org"},
+        {"type": "FileHash-SHA256", "indicator": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+      ]
+    },
+    {
+      "name": "Generic scanning noise",
+      "adversary": "",
+      "attack_ids": [{"id": "T1046", "name": "Network Service Discovery"}],
+      "indicators": [
+        {"type": "IPv4", "indicator": "198.51.100.77"},
+        {"type": "domain", "indicator": "scan-probe-test.xyz"}
+      ]
+    }
+  ]
+}
