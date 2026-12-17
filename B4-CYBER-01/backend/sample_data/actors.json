@@ -1,0 +1,26 @@
+{
+  "APT28": {
+    "aliases": ["Fancy Bear", "Sofacy", "STRONTIUM"],
+    "country": "Russia",
+    "lat": 55.75,
+    "lon": 37.62,
+    "motivation": "Espionage",
+    "description": "State-linked group known for spear-phishing and credential theft against government and defense targets."
+  },
+  "Lazarus Group": {
+    "aliases": ["HIDDEN COBRA", "Zinc"],
+    "country": "North Korea",
+    "lat": 39.03,
+    "lon": 125.75,
+    "motivation": "Financial gain / espionage",
+    "description": "Group associated with large-scale financial theft and destructive malware campaigns."
+  },
+  "FIN7": {
+    "aliases": ["Carbanak", "Carbon Spider"],
+    "country": "Eastern Europe",
+    "lat": 50.45,
+    "lon": 30.52,
+    "motivation": "Financial gain",
+    "description": "Financially motivated group targeting retail and hospitality payment systems."
+  }
+}

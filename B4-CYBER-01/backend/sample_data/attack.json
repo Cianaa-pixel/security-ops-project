@@ -1,0 +1,9 @@
+{
+  "T1566": "Phishing",
+  "T1071": "Application Layer Protocol",
+  "T1105": "Ingress Tool Transfer",
+  "T1059": "Command and Scripting Interpreter",
+  "T1204": "User Execution",
+  "T1055": "Process Injection",
+  "T1046": "Network Service Discovery"
+}
