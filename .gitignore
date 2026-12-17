@@ -1,5 +1,16 @@
-.env
-node_modules/
 __pycache__/
+*.pyc
 .venv/
+venv/
+.pytest_cache/
 *.db
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Large raw datasets (never commit)
+datasets/raw/
+*.tgz
+*.json.gz
+*.zip
