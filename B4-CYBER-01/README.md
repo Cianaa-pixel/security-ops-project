@@ -43,3 +43,6 @@ Splunk BOTS v2 is supported through an export + convert step. See [`datasets/REA
 
 ## Limitations
 SQLite instead of Elastic/OpenSearch; the bundled sample data is hand-made (BOTS v2 must be downloaded and exported by you); MISP, Sigma rules and Wazuh are not implemented; no authentication. See the root README for the full list.
+**Live demos**
+- ThreatLens: https://YOUR-THREATLENS.vercel.app
+(Free hosting: the first load can take about a minute, and data resets on restart. Click the demo buttons first.)

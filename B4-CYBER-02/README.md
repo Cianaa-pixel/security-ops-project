@@ -47,6 +47,5 @@ NVD CVSS scores via `backend/scripts/import_nvd.py`. See [`datasets/README.md`](
 ## Limitations
 SQLite instead of PostgreSQL; internal tickets instead of Jira/GitHub; EPSS/KEV use bundled snapshots unless `LIVE_ENRICH=1`; NVD data is imported with a script, not fetched live by the app; no authentication. See the root README for the full list.
 **Live demos**
-- ThreatLens: https://YOUR-THREATLENS.vercel.app
 - VulnTrack: https://YOUR-VULNTRACK.vercel.app
 (Free hosting: the first load can take about a minute, and data resets on restart. Click the demo buttons first.)
