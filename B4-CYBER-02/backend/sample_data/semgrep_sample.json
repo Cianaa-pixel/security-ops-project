@@ -1,0 +1,8 @@
+{
+  "repo": "payments-api",
+  "results": [
+    {"check_id": "python.django.security.injection.sql.sql-injection-db-cursor-execute", "extra": {"severity": "ERROR"}},
+    {"check_id": "generic.secrets.security.detected-aws-access-key-id", "extra": {"severity": "ERROR"}},
+    {"check_id": "python.flask.security.audit.debug-enabled", "extra": {"severity": "WARNING"}}
+  ]
+}

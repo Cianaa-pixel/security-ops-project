@@ -1,0 +1,9 @@
+IP,Hostname,Port,NVT Name,CVEs,CVSS,Severity
+10.0.1.10,web-01,8080,Apache Log4j RCE (Log4Shell),CVE-2021-44228,10.0,Critical
+10.0.1.20,db-01,5432,OpenSSL infinite loop DoS,CVE-2022-0778,7.5,High
+10.0.1.30,mail-01,443,Microsoft Outlook elevation of privilege,CVE-2023-23397,9.8,Critical
+10.0.1.40,intranet-01,445,Netlogon Zerologon,CVE-2020-1472,10.0,Critical
+10.0.1.40,intranet-01,445,SMBv1 EternalBlue,CVE-2017-0144,8.1,High
+10.0.1.50,file-01,22,SSH weak cipher (SWEET32),CVE-2016-2183,5.0,Medium
+10.0.1.50,file-01,80,HTTP TRACE method enabled,,2.6,Low
+10.0.1.20,db-01,22,OpenSSH regreSSHion,CVE-2024-6387,8.1,High

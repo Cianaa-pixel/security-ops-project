@@ -1,0 +1,8 @@
+[
+  {"name": "web-01", "criticality": 5, "internet_exposed": true, "owner": "alice@corp.example"},
+  {"name": "db-01", "criticality": 5, "internet_exposed": false, "owner": "bob@corp.example"},
+  {"name": "mail-01", "criticality": 4, "internet_exposed": true, "owner": "carol@corp.example"},
+  {"name": "intranet-01", "criticality": 3, "internet_exposed": false, "owner": "dave@corp.example"},
+  {"name": "file-01", "criticality": 2, "internet_exposed": false, "owner": "erin@corp.example"},
+  {"name": "payments-api", "criticality": 5, "internet_exposed": true, "owner": "frank@corp.example"}
+]

@@ -1,0 +1,14 @@
+{
+  "ArtifactName": "web-01",
+  "Results": [
+    {
+      "Target": "app.jar",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-2021-44228", "PkgName": "log4j-core", "Title": "Log4Shell remote code execution", "Severity": "CRITICAL", "CVSS": {"nvd": {"V3Score": 10.0}}},
+        {"VulnerabilityID": "CVE-2022-22965", "PkgName": "spring-beans", "Title": "Spring4Shell RCE", "Severity": "CRITICAL", "CVSS": {"nvd": {"V3Score": 9.8}}},
+        {"VulnerabilityID": "CVE-2023-4863", "PkgName": "libwebp", "Title": "libwebp heap buffer overflow", "Severity": "HIGH", "CVSS": {"nvd": {"V3Score": 8.8}}},
+        {"VulnerabilityID": "CVE-2022-31129", "PkgName": "moment", "Title": "moment.js ReDoS", "Severity": "HIGH", "CVSS": {"nvd": {"V3Score": 7.5}}}
+      ]
+    }
+  ]
+}

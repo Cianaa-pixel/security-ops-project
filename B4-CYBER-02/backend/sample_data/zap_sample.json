@@ -1,0 +1,22 @@
+{
+  "site": [
+    {
+      "@name": "https://web-01",
+      "@host": "web-01",
+      "alerts": [
+        {"name": "SQL Injection", "riskcode": "3", "cweid": "89"},
+        {"name": "Cross Site Scripting (Reflected)", "riskcode": "3", "cweid": "79"},
+        {"name": "Cookie Without Secure Flag", "riskcode": "1", "cweid": "614"},
+        {"name": "X-Frame-Options Header Not Set", "riskcode": "2", "cweid": "1021"}
+      ]
+    },
+    {
+      "@name": "https://payments-api",
+      "@host": "payments-api",
+      "alerts": [
+        {"name": "Broken Access Control", "riskcode": "3", "cweid": "284"},
+        {"name": "Missing Anti-clickjacking Header", "riskcode": "1", "cweid": "1021"}
+      ]
+    }
+  ]
+}
